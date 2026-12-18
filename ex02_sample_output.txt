@@ -1,0 +1,337 @@
+Menu
+
+1.isEmpty
+2.insertAtFirst
+3.insertAtLast
+4.insertByPosition
+5.insertAtMiddle
+6.deleteAtFirst
+7.deleteAtLast
+8.deleteByPosition
+9.deleteAtMiddle
+10.searchByElement
+11.displayForward
+12.moveLastToFirst
+13.insertBeforeId
+14.deleteByEvenPosition
+15.deleteByOddPosition
+16.Exit
+
+
+
+Enter choice:1
+
+
+List is Empty
+
+
+Enter choice:2
+Enter the product id,name,quantity,price:101
+Milk
+20
+15
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+101     Milk    20      15
+
+Enter choice:3
+Enter the product id,name,quantity,price:102
+Choc
+30
+5
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+101     Milk    20      15
+102     Choc    30      5
+
+Enter choice:5
+Enter the product id,name,quantity,price:103
+Bisc
+20
+10
+
+
+INSERTED  SUCCESSFULLY
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+101     Milk    20      15
+103     Bisc    20      10
+102     Choc    30      5
+
+Enter choice:4
+
+
+Enter the Position3
+Enter the product id,name,quantity,price:104
+Juic
+10
+45
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+101     Milk    20      15
+103     Bisc    20      10
+104     Juic    10      45
+102     Choc    30      5
+
+Enter choice:13
+Enter the id of the product before which new product to be inserted:104
+Enter the product id,name,quantity,price:5
+Ragi
+20
+50
+Inserted Successfully
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+101     Milk    20      15
+103     Bisc    20      10
+105     Ragi    20      50
+104     Juic    10      45
+102     Choc    30      5
+
+Enter choice:10
+
+
+Enter id of the product to search103
+
+
+ID      NAME    QUANTITY        PRICE
+
+103     Bisc    20      10
+
+PRODUCT FOUND
+
+Enter choice:10
+
+
+Enter id of the product to search34
+
+
+PRODUCT NOT FOUND
+
+Enter choice:12
+Moved last product to first Successfully
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+102     Choc    30      5
+101     Milk    20      15
+103     Bisc    20      10
+105     Ragi    20      50
+104     Juic    10      45
+
+Enter choice:12
+Moved last product to first Successfully
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+104     Juic    10      45
+102     Choc    30      5
+101     Milk    20      15
+103     Bisc    20      10
+105     Ragi    20      50
+
+Enter choice:14
+Deleted Successfully
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+104     Juic    10      45
+101     Milk    20      15
+105     Ragi    20      50
+
+Enter choice:15
+Deleted Successfully
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+101     Milk    20      15
+
+Enter choice:6
+
+
+DELETED SUCCESSFULLY
+
+Enter choice:1
+
+
+List is Empty
+
+
+Enter choice:2
+Enter the product id,name,quantity,price:102
+Choc
+20
+14
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:103
+Bisc
+14
+25
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:104
+Juic
+30
+45
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:105
+Ragi
+40
+50
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+105     Ragi    40      50
+104     Juic    30      45
+103     Bisc    14      25
+102     Choc    20      14
+
+Enter choice:2
+Enter the product id,name,quantity,price:101
+Milk
+20
+15
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+101     Milk    20      15
+105     Ragi    40      50
+104     Juic    30      45
+103     Bisc    14      25
+102     Choc    20      14
+
+Enter choice:8
+
+
+Enter the Position4
+
+
+DELETED SUCCESSFULLY
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+101     Milk    20      15
+105     Ragi    40      50
+104     Juic    30      45
+102     Choc    20      14
+
+Enter choice:7
+
+
+DELETED SUCCESSFULLY
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+101     Milk    20      15
+105     Ragi    40      50
+104     Juic    30      45
+
+Enter choice:9
+
+
+DELETED SUCCESSFULLY
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+101     Milk    20      15
+104     Juic    30      45
+
+Enter choice:6
+
+
+DELETED SUCCESSFULLY
+
+Enter choice:11
+
+
+ID      NAME    QUANTITY        PRICE
+
+104     Juic    30      45
+
+Enter choice:7
+
+
+DELETED SUCCESSFULLY
+
+Enter choice:11
+
+
+LIST IS EMPTY
+
+Enter choice:16
+
+
+----EXITING-----

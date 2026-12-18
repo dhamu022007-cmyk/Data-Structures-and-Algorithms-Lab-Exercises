@@ -1,0 +1,114 @@
+----------MENU----------
+
+01.isEmpty
+02.peek
+03.DisplayForward
+
+04.push
+05.pop
+06.makeStackEmpty
+07.size
+08.Exit
+
+
+Enter Choice: 1
+
+Stack is Empty
+
+Enter Choice: 2
+
+Stack is Empty
+
+Enter Choice: 3
+
+Stack is Empty
+
+Enter Choice: 4
+Enter Product details id,name,quantity,price:
+
+Enter Product Name,Id,Quantity,Price:Milk
+101
+20
+10
+
+Product pushed into the stack
+
+Enter Choice: 4
+Enter Product details id,name,quantity,price:
+
+Enter Product Name,Id,Quantity,Price:Choc
+102
+30
+15
+
+Product pushed into the stack
+
+Enter Choice: 3
+NAME    ID      QUANTITY        PRICE
+
+Choc    102     30      15
+Milk    101     20      10
+
+Enter Choice: 4
+Enter Product details id,name,quantity,price:
+
+Enter Product Name,Id,Quantity,Price:Bisc
+103
+20
+15
+
+Product pushed into the stack
+
+Enter Choice: 4
+Enter Product details id,name,quantity,price:
+
+Enter Product Name,Id,Quantity,Price:Juic
+104
+10
+85
+
+Product pushed into the stack
+
+Enter Choice: 3
+NAME    ID      QUANTITY        PRICE
+
+Juic    104     10      85
+Bisc    103     20      15
+Choc    102     30      15
+Milk    101     20      10
+
+Enter Choice: 2
+NAME    ID      QUANTITY        PRICE
+
+Juic    104     10      85
+Peek element displayed
+
+Enter Choice: 7
+Size:4
+
+Enter Choice: 5
+NAME    ID      QUANTITY        PRICE
+
+Juic    104     10      85
+Product poped from the stack
+
+Enter Choice: 7
+Size:3
+
+Enter Choice: 6
+NAME    ID      QUANTITY        PRICE
+
+Bisc    103     20      15
+Choc    102     30      15
+Milk    101     20      10
+Stack Emptied
+
+Enter Choice: 7
+Size:0
+
+Enter Choice: 1
+
+Stack is Empty
+
+Enter Choice: 8
+-----EXITING-----

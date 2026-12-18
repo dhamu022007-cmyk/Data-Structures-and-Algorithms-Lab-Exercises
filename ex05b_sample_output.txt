@@ -1,0 +1,110 @@
+----------MENU----------
+
+01.isEmpty
+02.peek
+03.DisplayQueue
+
+04.Enqueue
+05.Dequeue
+06.makeStackEmpty
+07.size
+08.Exit
+
+
+Enter Choice: 1
+
+Queue is Empty
+
+Enter Choice: 2
+
+Queue is Empty
+
+Enter Choice: 3
+
+Queue is Empty
+
+Enter Choice: 4
+
+
+Enter Product Name,Id,Quantity,Price:Milk
+101
+20
+30
+
+Product Added into the Queue
+
+Enter Choice: 4
+
+
+Enter Product Name,Id,Quantity,Price:Choc
+102
+30
+10
+
+Product Added into the Queue
+
+Enter Choice: 4
+
+
+Enter Product Name,Id,Quantity,Price:Bisc
+103
+40
+16
+
+Product Added into the Queue
+
+Enter Choice: 4
+
+
+Enter Product Name,Id,Quantity,Price:Juic
+104
+10
+85
+
+Product Added into the Queue
+
+Enter Choice: 3
+NAME    ID      QUANTITY        PRICE
+
+Milk    101     20      30
+Choc    102     30      10
+Bisc    103     40      16
+Juic    104     10      85
+
+Enter Choice: 2
+NAME    ID      QUANTITY        PRICE
+
+Milk    101     20      30
+Peek product displayed
+
+Enter Choice: 7
+Size:4
+
+Enter Choice: 5
+NAME    ID      QUANTITY        PRICE
+
+Milk    101     20      30
+Product deleted from the Queue
+
+Enter Choice: 7
+Size:3
+
+Enter Choice: 6
+NAME    ID      QUANTITY        PRICE
+
+Choc    102     30      10
+Bisc    103     40      16
+Juic    104     10      85
+Queue Emptied
+
+Enter Choice: 7
+Size:0
+
+Enter Choice: 1
+
+Queue is Empty
+
+Enter Choice: 8
+
+
+-----EXITING-----

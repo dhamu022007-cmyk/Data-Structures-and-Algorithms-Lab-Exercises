@@ -1,0 +1,120 @@
+Menu
+
+1.isEmpty
+2.insert
+3.findMin
+4.findMax
+5.search
+6.inOrder
+7.preOrder
+8.postOrder
+9.Exit
+
+
+
+Enter choice:2
+Enter the product id,name,quantity,price:30
+Milk
+4
+20
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:20
+Choc
+30
+400
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:10
+Ragi
+50
+100
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:40
+Ghee
+100
+45
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:50
+Bisc
+4
+50
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:3
+
+
+ID      NAME    QNTY    PRICE
+
+10      Ragi    50      100
+
+Enter choice:4
+
+
+ID      NAME    QNTY    PRICE
+
+50      Bisc    4       50
+
+Enter choice:5
+
+
+Enter key to seacrh:40
+Product Found
+
+ID      NAME    QNTY    PRICE
+
+40      Ghee    100     45
+
+Enter choice:6
+
+
+ID      NAME    QNTY    PRICE
+
+10      Ragi    50      100
+20      Choc    30      400
+30      Milk    4       20
+40      Ghee    100     45
+50      Bisc    4       50
+
+Enter choice:7
+
+
+ID      NAME    QNTY    PRICE
+
+20      Choc    30      400
+10      Ragi    50      100
+40      Ghee    100     45
+30      Milk    4       20
+50      Bisc    4       50
+
+Enter choice:8
+
+
+ID      NAME    QNTY    PRICE
+
+10      Ragi    50      100
+30      Milk    4       20
+50      Bisc    4       50
+40      Ghee    100     45
+20      Choc    30      400
+
+Enter choice:9
+
+
+------Exiting-------

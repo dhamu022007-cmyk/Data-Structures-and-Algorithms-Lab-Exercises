@@ -1,0 +1,284 @@
+Enter Capacity: 5
+
+
+Menu
+1.isFull
+2.isEmpty
+3.insertAtFirst
+4.insertAtLast
+5.insertByPosition
+6.insertAtMiddle
+7.deleteAtFirst
+8.deleteAtLast
+9.deleteByPosition
+10.deleteAtMiddle
+11.deleteAnElement
+12.searchByElement
+13.searchByIndex
+14.displayForward
+15.displayBackward
+16.insertBefore
+17.deleteAfter18.Exit
+
+
+
+Enter your Choice:1
+
+
+List is Not Full
+
+
+Enter your Choice:2
+
+
+List is Empty
+
+
+Enter your Choice:3
+
+
+Enter the Product information to be inserted First:
+
+Enter Product Name,ID,Quantity,Price:Milk
+101
+10
+15
+
+
+Product inserted Successfully
+
+Enter your Choice:4
+
+
+Enter the Product details to be inserted Last:
+
+Enter Product Name,ID,Quantity,Price:Choc
+102
+30
+20
+
+
+Product Successfully inserted at Last
+
+Enter your Choice:5
+
+
+Enter the Element to be inserted:
+
+Enter Product Name,ID,Quantity,Price:Bics
+103
+40
+15
+
+
+Enter the position:3
+
+
+Element Successfully inserted at position
+
+Enter your Choice:14
+NAME    ID      QUANTITY        PRICE
+Milk    101     10      15
+Choc    102     30      20
+Bics    103     40      15
+
+
+Enter your Choice:6
+
+
+Enter the element to be inserted at Middle:
+
+Enter Product Name,ID,Quantity,Price:Juic
+104
+30
+85
+
+
+Element Successfully inserted at Middle
+
+Enter your Choice:14
+NAME    ID      QUANTITY        PRICE
+Milk    101     10      15
+Juic    104     30      85
+Choc    102     30      20
+Bics    103     40      15
+
+
+Enter your Choice:16
+Enter the id of the product before which the product  to be included:105
+Enter the product details:
+
+Enter Product Name,ID,Quantity,Price:Tea
+105
+30
+10
+Produt Not found
+
+Enter your Choice:16
+Enter the id of the product before which the product  to be included:102
+Enter the product details:
+
+Enter Product Name,ID,Quantity,Price:Tea
+105
+30
+10
+Product inserted successfully
+
+Enter your Choice:12
+Enter the Product ID:103
+NAME    ID      QUANTITY        PRICE
+Bics    103     40      15
+
+
+Product is found
+
+Enter your Choice:13
+
+
+Enter the index:3
+NAME    ID      QUANTITY        PRICE
+Choc    102     30      20
+1
+
+Product found
+
+Enter your Choice:14
+NAME    ID      QUANTITY        PRICE
+Milk    101     10      15
+Juic    104     30      85
+Tea     105     30      10
+Choc    102     30      20
+Bics    103     40      15
+
+
+Enter your Choice:15
+NAME    ID      QUANTITY        PRICE
+Bics    103     40      15
+Choc    102     30      20
+Tea     105     30      10
+Juic    104     30      85
+Milk    101     10      15
+
+
+Enter your Choice:10
+
+
+Product deleted successfully
+
+Enter your Choice:14
+NAME    ID      QUANTITY        PRICE
+Milk    101     10      15
+Juic    104     30      85
+Choc    102     30      20
+Bics    103     40      15
+
+
+Enter your Choice:9
+
+
+Enter the Position:3
+
+
+Product deleted successfully
+
+Enter your Choice:14
+NAME    ID      QUANTITY        PRICE
+Milk    101     10      15
+Juic    104     30      85
+Bics    103     40      15
+
+
+Enter your Choice:8
+Product Deleted at last
+
+Enter your Choice:14
+NAME    ID      QUANTITY        PRICE
+Milk    101     10      15
+Juic    104     30      85
+
+
+Enter your Choice:7
+
+
+First element deleted successfully
+
+Enter your Choice:14
+NAME    ID      QUANTITY        PRICE
+Juic    104     30      85
+
+
+Enter your Choice:11
+
+
+Enter the ID of the product to be deleted104
+
+
+Product deleted successfully
+
+Enter your Choice:14
+list is empty
+
+
+Enter your Choice:3
+
+
+Enter the Product information to be inserted First:
+
+Enter Product Name,ID,Quantity,Price:milk
+101
+20
+10
+
+
+Product inserted Successfully
+
+Enter your Choice:3
+
+
+Enter the Product information to be inserted First:
+
+Enter Product Name,ID,Quantity,Price:choc
+102
+30
+15
+
+
+Product inserted Successfully
+
+Enter your Choice:14
+NAME    ID      QUANTITY        PRICE
+choc    102     30      15
+milk    101     20      10
+
+
+Enter your Choice:17
+Enter the id of the product for which the next product to be deleted:102
+Product Deleted successfully
+
+Enter your Choice:14
+NAME    ID      QUANTITY        PRICE
+choc    102     30      15
+
+
+Enter your Choice:17
+Enter the id of the product for which the next product to be deleted:102
+No product found after given id
+
+Enter your Choice:14
+NAME    ID      QUANTITY        PRICE
+choc    102     30      15
+
+
+Enter your Choice:7
+
+
+First element deleted successfully
+
+Enter your Choice:14
+list is empty
+
+
+Enter your Choice:18
+
+
+-----Program Exit------

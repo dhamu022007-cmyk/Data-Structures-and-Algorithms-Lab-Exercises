@@ -1,0 +1,146 @@
+Enter total number of Product vertices for the Graph: 5
+
+
+----GRAPH OPERATION MENU----
+1. Construct/Input Graph (Vertices & Weighted Edges)
+2. Perform BFS Traversal
+3. Perform DFS Traversal
+4. Exit
+Enter your choice: 1
+
+Assign Products to Vertices
+
+Vertex [0] Details:
+Enter Product Name: Milk
+Enter ID: 1
+Enter Quantity: 3
+Enter Price: 30
+
+Vertex [1] Details:
+Enter Product Name: Bisc
+Enter ID: 2
+Enter Quantity: 3
+Enter Price: 40
+
+Vertex [2] Details:
+Enter Product Name: Choc
+Enter ID: 3
+Enter Quantity: 2
+Enter Price: 85
+
+Vertex [3] Details:
+Enter Product Name: Juic
+Enter ID: 4
+Enter Quantity: 1
+Enter Price: 65
+
+Vertex [4] Details:
+Enter Product Name: Ragi
+Enter ID: 5
+Enter Quantity: 2
+Enter Price: 105
+
+Enter total number of edges to add: 3
+
+Define Undirected Weighted Edges
+Edge 1 -> Enter Source (0 to 4), Destination, and Weight: 0 1 3
+Edge 2 -> Enter Source (0 to 4), Destination, and Weight: 1 4 5
+Edge 3 -> Enter Source (0 to 4), Destination, and Weight: 4 0 2
+
+Graph Constructed Successfully
+
+----GRAPH OPERATION MENU----
+1. Construct/Input Graph (Vertices & Weighted Edges)
+2. Perform BFS Traversal
+3. Perform DFS Traversal
+4. Exit
+Enter your choice: 2
+Enter starting vertex for BFS (0 to 4): 0
+
+--- BFS Traversal Sequence (Product Details) ---
+Name    ID      Qty     Price
+Milk    1       3       30
+Bisc    2       3       40
+Ragi    5       2       105
+
+[Disconnected Component Found]
+Choc    3       2       85
+
+[Disconnected Component Found]
+Juic    4       1       65
+
+Traversed Successfully
+
+----GRAPH OPERATION MENU----
+1. Construct/Input Graph (Vertices & Weighted Edges)
+2. Perform BFS Traversal
+3. Perform DFS Traversal
+4. Exit
+Enter your choice: 3
+Enter starting vertex for DFS (0 to 4): 0
+
+--- DFS Traversal Sequence (Product Details) ---
+Name    ID      Qty     Price
+Milk    1       3       30
+Bisc    2       3       40
+Ragi    5       2       105
+
+[Disconnected Component Found]
+Choc    3       2       85
+
+[Disconnected Component Found]
+Juic    4       1       65
+
+Traversed Successfully
+
+----GRAPH OPERATION MENU----
+1. Construct/Input Graph (Vertices & Weighted Edges)
+2. Perform BFS Traversal
+3. Perform DFS Traversal
+4. Exit
+Enter your choice: 2
+Enter starting vertex for BFS (0 to 4): 2
+
+--- BFS Traversal Sequence (Product Details) ---
+Name    ID      Qty     Price
+Choc    3       2       85
+
+[Disconnected Component Found]
+Bisc    2       3       40
+Milk    1       3       30
+Ragi    5       2       105
+
+[Disconnected Component Found]
+Juic    4       1       65
+
+Traversed Successfully
+
+----GRAPH OPERATION MENU----
+1. Construct/Input Graph (Vertices & Weighted Edges)
+2. Perform BFS Traversal
+3. Perform DFS Traversal
+4. Exit
+Enter your choice: 3
+Enter starting vertex for DFS (0 to 4): 3
+
+--- DFS Traversal Sequence (Product Details) ---
+Name    ID      Qty     Price
+Juic    4       1       65
+
+[Disconnected Component Found]
+Bisc    2       3       40
+Milk    1       3       30
+Ragi    5       2       105
+
+[Disconnected Component Found]
+Choc    3       2       85
+
+Traversed Successfully
+
+----GRAPH OPERATION MENU----
+1. Construct/Input Graph (Vertices & Weighted Edges)
+2. Perform BFS Traversal
+3. Perform DFS Traversal
+4. Exit
+Enter your choice: 4
+-----Exiting-----

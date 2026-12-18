@@ -1,0 +1,248 @@
+Menu
+
+1.isEmpty
+2.insert
+3.findMin
+4.findMax
+5.search
+6.inOrder
+7.preOrder
+8.postOrder
+9.deleteProduct
+10.Exit
+
+
+
+Enter choice:1
+
+
+List is Empty
+
+
+Enter choice:2
+Enter the product id,name,quantity,price:89
+Milk
+30
+200
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:12
+Bisc
+10
+20
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:56
+Ragi
+20
+40
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:100
+Ghee
+50
+20
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:27
+Pen
+4
+60
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:10
+Pant
+3
+400
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:94
+Soap
+3
+60
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:45
+Jam
+
+6
+300
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:78
+Juic
+20
+400
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:2
+Enter the product id,name,quantity,price:15
+Gram
+200
+70
+
+
+INSERTED SUCCESSFULLY
+
+Enter choice:3
+
+
+ID      NAME    QNTY    PRICE
+
+10      Pant    3       400
+
+Enter choice:4
+
+
+ID      NAME    QNTY    PRICE
+
+100     Ghee    50      20
+
+Enter choice:5
+
+
+Enter key to seacrh:45
+Product Found
+
+ID      NAME    QNTY    PRICE
+
+45      Jam     6       300
+
+Enter choice:6
+
+
+ID      NAME    QNTY    PRICE
+
+10      Pant    3       400
+12      Bisc    10      20
+15      Gram    200     70
+27      Pen     4       60
+45      Jam     6       300
+56      Ragi    20      40
+78      Juic    20      400
+89      Milk    30      200
+94      Soap    3       60
+100     Ghee    50      20
+
+Enter choice:7
+
+
+ID      NAME    QNTY    PRICE
+
+89      Milk    30      200
+12      Bisc    10      20
+10      Pant    3       400
+56      Ragi    20      40
+27      Pen     4       60
+15      Gram    200     70
+45      Jam     6       300
+78      Juic    20      400
+100     Ghee    50      20
+94      Soap    3       60
+
+Enter choice:8
+
+
+ID      NAME    QNTY    PRICE
+
+10      Pant    3       400
+15      Gram    200     70
+45      Jam     6       300
+27      Pen     4       60
+78      Juic    20      400
+56      Ragi    20      40
+12      Bisc    10      20
+94      Soap    3       60
+100     Ghee    50      20
+89      Milk    30      200
+
+Enter choice:9
+
+
+Enter id to delete:89
+Product deleted Successfully
+
+Enter choice:9
+
+
+Enter id to delete:12
+Product deleted Successfully
+
+Enter choice:9
+
+
+Enter id to delete:78
+Product deleted Successfully
+
+Enter choice:9
+
+
+Enter id to delete:56
+Product deleted Successfully
+
+Enter choice:6
+
+
+ID      NAME    QNTY    PRICE
+
+10      Pant    3       400
+15      Gram    200     70
+27      Pen     4       60
+45      Jam     6       300
+94      Soap    3       60
+100     Ghee    50      20
+
+Enter choice:7
+
+
+ID      NAME    QNTY    PRICE
+
+94      Soap    3       60
+15      Gram    200     70
+10      Pant    3       400
+27      Pen     4       60
+45      Jam     6       300
+100     Ghee    50      20
+
+Enter choice:8
+
+
+ID      NAME    QNTY    PRICE
+
+10      Pant    3       400
+45      Jam     6       300
+27      Pen     4       60
+15      Gram    200     70
+100     Ghee    50      20
+94      Soap    3       60
+
+Enter choice:10
+
+
+------Exiting-------

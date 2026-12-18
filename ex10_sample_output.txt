@@ -1,0 +1,143 @@
+Enter Height: 4
+
+MENU
+1.isEmpty
+2.insert
+3.remove
+4.search
+5.display
+6.Exit
+
+Enter your Choice:2
+Enter the product id,name,quantity,price:101
+Milk
+2
+30
+
+
+Inserted Successfully
+
+Enter your Choice:2
+Enter the product id,name,quantity,price:102
+Ragi
+4
+68
+
+
+Inserted Successfully
+
+Enter your Choice:5
+
+S.No    ID      NAME    QNTY    PRICE
+
+0       NULL    NULL    NULL    NULL
+1       101     Milk    2       30
+2       102     Ragi    4       68
+3       NULL    NULL    NULL    NULL
+
+
+Enter your Choice:2
+Enter the product id,name,quantity,price:103
+Juic
+2
+100
+
+
+Inserted Successfully
+
+Enter your Choice:2
+Enter the product id,name,quantity,price:104
+Bis
+2
+40
+
+
+Inserted Successfully
+
+Enter your Choice:2
+Enter the product id,name,quantity,price:105
+Tea
+2
+30
+
+
+Inserted Successfully
+
+Enter your Choice:5
+
+S.No    ID      NAME    QNTY    PRICE
+
+0       104     Bis     2       40
+1       105     Tea     2       30
+        101     Milk    2       30
+2       102     Ragi    4       68
+3       103     Juic    2       100
+
+
+Enter your Choice:3
+
+Enter the ID to delete:103
+
+
+Deleted Successfully
+
+Enter your Choice:5
+
+S.No    ID      NAME    QNTY    PRICE
+
+0       104     Bis     2       40
+1       105     Tea     2       30
+        101     Milk    2       30
+2       102     Ragi    4       68
+3       NULL    NULL    NULL    NULL
+
+
+Enter your Choice:4
+
+Enter the ID to search101
+
+S.No    ID      NAME    QNTY    PRICE
+
+1       101     Milk    2       30
+
+
+Product Found
+
+Enter your Choice:3
+
+Enter the ID to delete:102
+
+
+Deleted Successfully
+
+Enter your Choice:5
+
+S.No    ID      NAME    QNTY    PRICE
+
+0       104     Bis     2       40
+1       105     Tea     2       30
+        101     Milk    2       30
+2       NULL    NULL    NULL    NULL
+3       NULL    NULL    NULL    NULL
+
+
+Enter your Choice:3
+
+Enter the ID to delete:101
+
+
+Deleted Successfully
+
+Enter your Choice:5
+
+S.No    ID      NAME    QNTY    PRICE
+
+0       104     Bis     2       40
+1       105     Tea     2       30
+2       NULL    NULL    NULL    NULL
+3       NULL    NULL    NULL    NULL
+
+
+Enter your Choice:6
+
+--------Exiting--------
